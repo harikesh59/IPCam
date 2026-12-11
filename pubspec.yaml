@@ -1,0 +1,32 @@
+name: ipcam
+description: A private, local network camera viewer.
+publish_to: none
+version: 0.3.0+3
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.11.1
+  easy_onvif: ^3.2.0
+  flutter_secure_storage: ^11.2.0
+  loggy: ^2.0.3
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_video: ^1.0.7
+  xml: ^7.0.1
+  http_auth: ^1.0.5
+  http: ^1.7.0
+  ffmpeg_kit_flutter_new_min: ^4.0.0
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

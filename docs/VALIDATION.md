@@ -4,7 +4,7 @@
 
 Checked on 2026-12-11:
 
-- The full unit/widget suite passes: 44 tests; the opt-in macOS recorder integration case is skipped by default. Narrow portrait (360 × 640), landscape (640 × 360), keyboard insets, phone discovery actions, and TV directional/Select activation have explicit widget coverage.
+- The full unit/widget suite passes: 44 tests; the external recorder and screenshot-generation cases are skipped by default. Narrow portrait (360 × 640), landscape (640 × 360), keyboard insets, phone discovery actions, and TV directional/Select activation have explicit widget coverage.
 - Android debug APK builds and installs on an Android TV API 36 ARM64 emulator. The app launches, and its 1920 × 1080 home layout and visible initial focus were inspected from a read-only screenshot.
 - On the user's physical **Smart TV Pro**, Android 14 / API 34 / 32-bit ARM / Mali-G52 GLES 3.2, all three native tests pass: secure storage; sustained 640 × 360 H.264 playback while recording; PNG snapshots; finalized MKV duration/video streams; recording finalization on background pause and reconnection without auto-recording on resume; and ONVIF discovery of the known local camera at `192.168.1.9`.
 - Media tests use a synthetic stream sent through a temporary ADB reverse tunnel, so no camera footage or credentials are captured. The discovery test only reads ONVIF advertisements. Test keys and files are removed.
@@ -21,7 +21,7 @@ Checked on 2026-12-11:
 - The TV emulator cannot create a usable MPV GLES video context with either host or SwiftShader rendering, so continuous native media validation was moved to the physical TV. Real LAN ONVIF discovery now passes on that TV.
 - Android release signing currently uses the development key for testing; Play Store distribution needs a private release key. iOS signing/App Store distribution and macOS notarization remain separate steps.
 - Existing saved macOS cameras and credentials were not modified; no physical camera was moved or reconfigured. The TV initially had no IPCam installation. Temporary test packages were removed by Flutter; after validation, the ARMv7 release **0.3.0 (1003)** was installed permanently and launched successfully through its Leanback entry point (cold launch about 1.1 seconds).
-- Final analyzer is clean; 44 unit/widget tests pass (one opt-in macOS recorder case skipped by default). The opt-in macOS recorder integration case also passed separately.
+- Final analyzer is clean; 44 unit/widget tests pass (external recorder and screenshot-generation cases skipped by default). The opt-in macOS recorder integration case also passed separately.
 
 ## macOS 0.2 validation (previous release)
 
